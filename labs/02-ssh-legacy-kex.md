@@ -59,7 +59,7 @@ Their offer: diffie-hellman-group-exchange-sha1,diffie-hellman-group14-sha1
 On the switch:
 
 ```
-%SSH-3-NO_MATCH: No matching kex algorithm found
+%SSH-3-NO_MATCH<img src="../photos/ssh-error.png" alt="SSH key exchange error" width="600">: No matching kex algorithm found
 ```
 
 ### Root cause
@@ -100,7 +100,7 @@ SW1#show users
    0 con 0                idle                 00:05:31
 *  1 vty 0     admin      idle                 00:00:00 192.168.12.122
 ```
-
+<img src="../photos/show users.png" alt="SSH session verified with show users" width="600">
 Two sessions: the console cable (`con 0`) and my SSH session from the PC (`vty 0`).
 
 ## 6. Extra finding
