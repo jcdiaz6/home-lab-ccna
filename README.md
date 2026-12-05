@@ -1,7 +1,8 @@
 # home-lab-ccna
 
 Hands-on CCNA home lab built around a used **Cisco Catalyst 2960-X** switch. I use it to practice the switching, security and management topics from the CCNA 200-301 exam on real hardware, not just in Packet Tracer.
-![Cisco Catalyst 2960-X wall-mounted](photos/switch-overview.jpg)
+
+<img src="photos/link-leds.jpeg" alt="Cisco Catalyst 2960-X with active link LEDs" width="400">
 
 ## Hardware
 
